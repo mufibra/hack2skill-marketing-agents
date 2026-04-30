@@ -31,6 +31,8 @@ def status():
 @app.get("/workflows")
 def workflows():
     from db.db_utils import get_recent_workflows
+import utils.transport
+import utils.session
     return {"workflows": get_recent_workflows(limit=20)}
 
 
